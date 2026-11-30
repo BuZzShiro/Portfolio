@@ -214,6 +214,36 @@ a.NavButton:active{
 	outline:3px solid rgba(255,255,255,1);
 	outline-offset:-3px;
 }
+.RendersClosing{
+	clear:both;
+	display:grid;
+	grid-template-columns:1fr minmax(280px, 0.7fr);
+	gap:48px;
+	align-items:end;
+	padding:72px 8% 64px;
+	background:linear-gradient(135deg, #1c1d22, #292a33);
+	color:#f7f7f8;
+}
+.RendersClosingEyebrow{
+	margin:0 0 12px;
+	color:#b7bdcf;
+	font-size:13px;
+	font-weight:700;
+	letter-spacing:0.14em;
+}
+.RendersClosing h1{
+	margin:0;
+	font-size:clamp(32px, 4vw, 52px);
+	letter-spacing:-0.045em;
+	line-height:1.06;
+}
+.RendersClosing > p{
+	max-width:520px;
+	margin:0;
+	font-size:18px;
+	line-height:1.6;
+	color:#d0d2da;
+}
 .render-gallery{
 	display:none;
 	align-items:center;
@@ -299,6 +329,11 @@ a.NavButton:active{
 	.RenderLink{
 		min-width:50%;
 		max-width:50%;
+	}
+	.RendersClosing{
+		grid-template-columns:1fr;
+		gap:20px;
+		padding:52px 24px;
 	}
 	.render-gallery{
 		padding:12px;
