@@ -477,7 +477,208 @@ footer{
 	max-width:100%;	
 	z-index:5;
 }
+
+/* Homepage */
+.HomePage{
+	max-width:1280px;
+	margin:0 auto;
+	padding:42px 32px 80px;
+	color:#f7f7f8;
+}
+.HomeHero{
+	min-height:500px;
+	display:grid;
+	grid-template-columns:minmax(0, 1.05fr) minmax(340px, 0.95fr);
+	align-items:center;
+	gap:30px;
+	overflow:hidden;
+	border:1px solid rgba(255,255,255,0.1);
+	border-radius:24px;
+	background:linear-gradient(125deg, #17171a 0%, #25252a 58%, #34343c 100%);
+	box-shadow:0 20px 60px rgba(0,0,0,0.22);
+}
+.HomeHeroCopy{
+	position:relative;
+	z-index:1;
+	padding:64px;
+}
+.HomeEyebrow{
+	margin:0 0 14px;
+	color:#b9bdcf;
+	font-size:13px;
+	font-weight:700;
+	letter-spacing:0.14em;
+}
+.HomeHero h1,
+.HomeIntro h2,
+.HomeClosing h2{
+	margin:0;
+	font-size:clamp(38px, 5vw, 68px);
+	line-height:1.05;
+	letter-spacing:-0.045em;
+}
+.HomeLead{
+	max-width:620px;
+	margin:24px 0 0;
+	font-size:20px;
+	line-height:1.55;
+	color:#d7d8df;
+}
+.HomeActions{
+	display:flex;
+	flex-wrap:wrap;
+	gap:12px;
+	margin-top:34px;
+}
+.HomeButton{
+	display:inline-block;
+	padding:13px 19px;
+	border:1px solid transparent;
+	border-radius:8px;
+	font-size:16px;
+	font-weight:700;
+	text-decoration:none;
+	transition:transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+.HomeButton:hover{
+	transform:translateY(-2px);
+}
+.HomeButtonPrimary{
+	background:#f0f1f5;
+	color:#222229;
+}
+.HomeButtonSecondary{
+	border-color:rgba(255,255,255,0.35);
+	color:#fff;
+}
+.HomeButtonSecondary:hover{
+	background:rgba(255,255,255,0.1);
+}
+.HomeHeroVisual{
+	position:relative;
+	align-self:stretch;
+	min-height:360px;
+	background:radial-gradient(circle at 50% 42%, rgba(255,255,255,0.2), transparent 55%);
+}
+.HomeHeroVisual:after{
+	content:"";
+	position:absolute;
+	inset:0;
+	background:linear-gradient(90deg, #25252a 0%, transparent 28%), linear-gradient(0deg, rgba(20,20,22,0.5), transparent 45%);
+}
+.HomeHeroVisual img{
+	position:absolute;
+	right:-9%;
+	bottom:-7%;
+	width:112%;
+	max-height:110%;
+	object-fit:contain;
+	filter:drop-shadow(0 26px 24px rgba(0,0,0,0.42));
+}
+.HomeIntro{
+	max-width:810px;
+	padding:100px 0 48px;
+}
+.HomeIntro h2{
+	font-size:clamp(32px, 4vw, 48px);
+}
+.HomeIntro > p:last-child{
+	margin:22px 0 0;
+	font-size:19px;
+	line-height:1.65;
+	color:#d0d1d8;
+}
+.HomeServices{
+	display:grid;
+	grid-template-columns:repeat(2, minmax(0, 1fr));
+	gap:16px;
+}
+.HomeServiceCard{
+	min-height:220px;
+	padding:30px;
+	box-sizing:border-box;
+	border:1px solid rgba(255,255,255,0.11);
+	border-radius:14px;
+	background:#202024;
+	transition:transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+.HomeServiceCard:hover{
+	transform:translateY(-4px);
+	border-color:rgba(255,255,255,0.32);
+	background:#28282e;
+}
+.HomeServiceNumber{
+	display:block;
+	color:#969bab;
+	font-weight:700;
+	letter-spacing:0.12em;
+}
+.HomeServiceCard h3{
+	margin:20px 0 10px;
+	font-size:24px;
+}
+.HomeServiceCard p{
+	margin:0;
+	font-size:16px;
+	line-height:1.55;
+	color:#ccced7;
+}
+.HomeServiceCard a{
+	display:inline-block;
+	margin-top:18px;
+	color:#fff;
+	font-weight:700;
+	text-decoration:none;
+}
+.HomeServiceCard a:hover{
+	text-decoration:underline;
+}
+.HomeClosing{
+	display:grid;
+	grid-template-columns:1fr minmax(280px, 0.7fr);
+	gap:50px;
+	align-items:end;
+	margin-top:72px;
+	padding:42px 0 0;
+	border-top:1px solid rgba(255,255,255,0.14);
+}
+.HomeClosing h2{
+	font-size:clamp(32px, 4vw, 48px);
+}
+.HomeClosing > p{
+	margin:0;
+	font-size:18px;
+	line-height:1.6;
+	color:#d0d1d8;
+}
 @media (max-width: 800px) {
+	.HomePage{
+		padding:22px 18px 60px;
+	}
+	.HomeHero{
+		min-height:0;
+		grid-template-columns:1fr;
+	}
+	.HomeHeroCopy{
+		padding:42px 28px 26px;
+	}
+	.HomeHeroVisual{
+		min-height:310px;
+	}
+	.HomeHeroVisual:after{
+		background:linear-gradient(0deg, #25252a 0%, transparent 34%);
+	}
+	.HomeIntro{
+		padding:64px 4px 32px;
+	}
+	.HomeServices{
+		grid-template-columns:1fr;
+	}
+	.HomeClosing{
+		grid-template-columns:1fr;
+		gap:22px;
+		margin-top:50px;
+	}
 Contact{
 	
 }
