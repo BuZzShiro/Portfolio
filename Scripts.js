@@ -13,7 +13,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   var thumbnails = Array.from(document.querySelectorAll(".RenderLink[data-render]"));
   var image = document.getElementById("gallery-image");
-  var caption = document.getElementById("gallery-caption");
+  var counter = document.getElementById("gallery-counter");
+  var title = document.getElementById("gallery-title");
+  var description = document.getElementById("gallery-description");
   var closeButton = gallery.querySelector(".gallery-close");
   var previousButton = gallery.querySelector(".gallery-previous");
   var nextButton = gallery.querySelector(".gallery-next");
@@ -25,7 +27,9 @@ document.addEventListener("DOMContentLoaded", function () {
     var thumbnail = thumbnails[currentIndex];
     image.src = "Images/Renders/" + thumbnail.dataset.render;
     image.alt = thumbnail.querySelector("img").alt;
-    caption.textContent = (currentIndex + 1) + " of " + thumbnails.length;
+    counter.textContent = (currentIndex + 1) + " of " + thumbnails.length;
+    title.textContent = thumbnail.dataset.title;
+    description.textContent = thumbnail.dataset.description;
   }
 
   function openGallery(index) {

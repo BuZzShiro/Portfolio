@@ -221,9 +221,23 @@ a.NavButton:active{
 	border:2px solid rgba(255,255,255,0.55);
 	object-fit:contain;
 }
-#gallery-caption{
+.gallery-caption{
 	padding-top:10px;
+}
+#gallery-counter{
+	margin:0;
 	font-size:16px;
+}
+#gallery-title{
+	margin:8px 0 0;
+	font-size:24px;
+	font-weight:600;
+}
+#gallery-description{
+	max-width:760px;
+	margin:6px auto 0;
+	font-size:16px;
+	line-height:1.45;
 }
 .gallery-navigation,
 .gallery-close{
