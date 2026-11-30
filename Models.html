@@ -41,18 +41,23 @@
 		</Header>
 		<model-viewer src="Models/SideTable.gltf" alt="A 3D model" id="MViewer" class="ModelViewer" shadow-intensity="1" shadow-softness="0" camera-controls auto-rotate>
 		</model-viewer>
+		<div class="ModelInfo" aria-live="polite">
+			<h1 id="model-title">Side Table</h1>
+			<p id="model-description">A compact side table model with a clean, practical design.</p>
+		</div>
 		<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
 		<!-- Loads <model-viewer> for old browsers like IE11: -->
 		<script nomodule src="https://unpkg.com/@google/model-viewer/dist/model-viewer-legacy.js"></script>
 		<div class="ModelSideBar">
-			<a href="#" class="ModelImgLinkVert" onclick="return false;"><img id="MImgLink" onClick='ChangeModel("Models/SideTable.gltf")' src="Images/SideTable.png" class="ModelImg" alt="SideTable"></a>
-			<a href="#" class="ModelImgLinkVert" onclick="return false;"><img id="MImgLink" onClick='ChangeModel("Models/Pagoda.gltf")' src="Images/Pagoda.png" class="ModelImg" alt="Desk"></a>
-			<a href="#" class="ModelImgLinkVert" onclick="return false;"><img id="MImgLink" onClick='ChangeModel("Models/Draws.gltf")' src="Images/Draws.png" class="ModelImg" alt="Draws"></a>
-			<a href="#" class="ModelImgLinkVert" onclick="return false;"><img id="MImgLink" onClick='ChangeModel("Models/RabbitHutch.gltf")' src="Images/RabbitHutch.png" class="ModelImg" alt="Rabbit Hutch"></a>
-			<a href="#" class="ModelImgLinkVert" onclick="return false;"><img id="MImgLink" onClick='ChangeModel("Models/Chair.gltf")' src="Images/Chair.png" class="ModelImg" alt="Chair"></a>
-			<a href="#" class="ModelImgLinkVert" onclick="return false;"><img id="MImgLink" onClick='ChangeModel("Models/Desk.gltf")' src="Images/Desk.png" class="ModelImg" alt="Desk"></a>
-			<a href="#" class="ModelImgLinkVert" onclick="return false;"><img id="MImgLink" onClick='ChangeModel("Models/Bookcase.gltf")' src="Images/Bookshelf.png" class="ModelImg" alt="Bookcase"></a>
-			<a href="#" class="ModelImgLinkVert" onclick="return false;"><img id="MImgLink" onClick='ChangeModel("Models/Lodge.gltf")' src="Images/Lodge.png" class="ModelImg" alt="Lodge"></a>
+			<!-- Update each data-title and data-description to change the model captions. -->
+			<a href="#" class="ModelImgLinkVert" onclick="return false;" data-model="Models/SideTable.gltf" data-title="Side Table" data-description="A compact side table model with a clean, practical design."><img onClick='ChangeModel("Models/SideTable.gltf")' src="Images/SideTable.png" class="ModelImg" alt="Side Table"></a>
+			<a href="#" class="ModelImgLinkVert" onclick="return false;" data-model="Models/Pagoda.gltf" data-title="Pagoda" data-description="A stylised pagoda model focused on layered architecture and silhouette."><img onClick='ChangeModel("Models/Pagoda.gltf")' src="Images/Pagoda.png" class="ModelImg" alt="Pagoda"></a>
+			<a href="#" class="ModelImgLinkVert" onclick="return false;" data-model="Models/Draws.gltf" data-title="Drawers" data-description="A furniture study featuring clean proportions and functional storage."><img onClick='ChangeModel("Models/Draws.gltf")' src="Images/Draws.png" class="ModelImg" alt="Drawers"></a>
+			<a href="#" class="ModelImgLinkVert" onclick="return false;" data-model="Models/RabbitHutch.gltf" data-title="Rabbit Hutch" data-description="A detailed small-scale shelter model with a practical outdoor design."><img onClick='ChangeModel("Models/RabbitHutch.gltf")' src="Images/RabbitHutch.png" class="ModelImg" alt="Rabbit Hutch"></a>
+			<a href="#" class="ModelImgLinkVert" onclick="return false;" data-model="Models/Chair.gltf" data-title="Chair" data-description="A seating model created to explore form, proportion, and materials."><img onClick='ChangeModel("Models/Chair.gltf")' src="Images/Chair.png" class="ModelImg" alt="Chair"></a>
+			<a href="#" class="ModelImgLinkVert" onclick="return false;" data-model="Models/Desk.gltf" data-title="Desk" data-description="A workstation model with a balanced, functional furniture design."><img onClick='ChangeModel("Models/Desk.gltf")' src="Images/Desk.png" class="ModelImg" alt="Desk"></a>
+			<a href="#" class="ModelImgLinkVert" onclick="return false;" data-model="Models/Bookcase.gltf" data-title="Bookcase" data-description="A shelving model built around simple structure and display space."><img onClick='ChangeModel("Models/Bookcase.gltf")' src="Images/Bookshelf.png" class="ModelImg" alt="Bookcase"></a>
+			<a href="#" class="ModelImgLinkVert" onclick="return false;" data-model="Models/Lodge.gltf" data-title="Lodge" data-description="A lodge environment model with a warm, rustic architectural style."><img onClick='ChangeModel("Models/Lodge.gltf")' src="Images/Lodge.png" class="ModelImg" alt="Lodge"></a>
 		</div>
 	</body>
 </html>

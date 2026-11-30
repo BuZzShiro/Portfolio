@@ -2,6 +2,18 @@ function ChangeModel(newModel) {
   var viewer = document.getElementById("MViewer");
   if (viewer && newModel) {
     viewer.src = newModel;
+    updateModelInfo(newModel);
+  }
+}
+
+function updateModelInfo(modelPath) {
+  var modelLink = document.querySelector('.ModelImgLinkVert[data-model="' + modelPath + '"]');
+  var title = document.getElementById("model-title");
+  var description = document.getElementById("model-description");
+
+  if (modelLink && title && description) {
+    title.textContent = modelLink.dataset.title;
+    description.textContent = modelLink.dataset.description;
   }
 }
 

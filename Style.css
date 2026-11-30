@@ -182,6 +182,29 @@ a.NavButton:active{
 	margin:0%;
 	padding:0;
 }
+.ModelInfo{
+	position:fixed;
+	right:28px;
+	bottom:28px;
+	z-index:3;
+	width:min(34vw, 460px);
+	padding:18px 20px;
+	box-sizing:border-box;
+	background:rgba(30,30,30,0.8);
+	color:rgba(255,255,255,1);
+	text-align:right;
+	pointer-events:none;
+}
+.ModelInfo h1{
+	margin:0;
+	font-size:28px;
+	font-weight:600;
+}
+.ModelInfo p{
+	margin:8px 0 0;
+	font-size:16px;
+	line-height:1.45;
+}
 .RenderImg{
 	display:block;
 	width:100%;
@@ -264,6 +287,15 @@ a.NavButton:active{
 	font-size:40px;
 }
 @media (max-width: 700px){
+	.ModelInfo{
+		right:14px;
+		bottom:14px;
+		width:calc(100vw - 28px);
+		padding:14px 16px;
+	}
+	.ModelInfo h1{
+		font-size:22px;
+	}
 	.RenderLink{
 		min-width:50%;
 		max-width:50%;
