@@ -7,7 +7,7 @@
 		<meta name="generator" content="Geany 1.37.1" />
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<link href="Style.css" rel="stylesheet">
-		<script src="Scripts.js"></script>
+			<script src="Scripts.js" defer></script>
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
@@ -20,16 +20,15 @@
 		<meta name="theme-color" content="#ffffff">
 	</head>
 	<body>
-		<!--
-		<div id="myModal" class="modal">
-			<div class="modal-content">
-				<a href="#" onclick="return false;" class="IconCloseLink"></a>
-				<a href="#" onclick="return false;" class="IconLinkLeft"></a>
-				<img src="Images/Renders/ZeroBioRoom.png" id="modal-image"/>
-				<a href="#" onclick="return false;" class="IconLinkRight"></a>
+			<div id="render-gallery" class="render-gallery" role="dialog" aria-modal="true" aria-label="Render image gallery" aria-hidden="true">
+				<button class="gallery-close" type="button" aria-label="Close gallery">&times;</button>
+				<button class="gallery-navigation gallery-previous" type="button" aria-label="Previous image">&#10094;</button>
+				<figure class="gallery-figure">
+					<img id="gallery-image" src="" alt="">
+					<figcaption id="gallery-caption"></figcaption>
+				</figure>
+				<button class="gallery-navigation gallery-next" type="button" aria-label="Next image">&#10095;</button>
 			</div>
-		</div>
-		-->
 		<Header>
 			<Nav>
 				<div class="Contact">
@@ -45,19 +44,19 @@
 				</div>
 			</Nav>
 		</Header>
-		<div class="RenderMain">
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/ZeroBioRoom-Thumb.png" class="RenderImg" onclick='OpenLargeImg("ZeroBioRoom.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/Museum-Thumb.png" class="RenderImg" onclick='OpenLargeImg("Museum.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/Room-Thumb.png" class="RenderImg" onclick='OpenLargeImg("Room.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/SecurityCam-Thumb.png" class="RenderImg" onclick='OpenLargeImg("SecurityCam.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/Planet-Thumb.png" class="RenderImg" onclick='OpenLargeImg("Planet.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/TableFor2Thumb.png" class="RenderImg" onclick='OpenLargeImg("TableFor2.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/PotMirror-Thumb.png" class="RenderImg" onclick='OpenLargeImg("PotMirror.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/FruitBowlThumb.png" class="RenderImg" onclick='OpenLargeImg("FancyCieling.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/MedicalLab-Thumb.png" class="RenderImg" onclick='OpenLargeImg("MedicalLab.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/BedroomThumb.png" class="RenderImg" onclick='OpenLargeImg("Safe.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/Diamond-Thumb.png" class="RenderImg" onclick='OpenLargeImg("Diamond.png")'></a>
-			<a href="#" class="RenderLink" onclick="return false;"><img src="Images/Renders/NekoRoom-Thumb.png" class="RenderImg" onclick='OpenLargeImg("NekoRoom.png")'></a>
+			<div class="RenderMain">
+				<button class="RenderLink" type="button" data-render="ZeroBioRoom.png"><img src="Images/Renders/ZeroBioRoom-Thumb.png" class="RenderImg" alt="Zero Bio Room render"></button>
+				<button class="RenderLink" type="button" data-render="Museum.png"><img src="Images/Renders/Museum-Thumb.png" class="RenderImg" alt="Museum render"></button>
+				<button class="RenderLink" type="button" data-render="Room.png"><img src="Images/Renders/Room-Thumb.png" class="RenderImg" alt="Room render"></button>
+				<button class="RenderLink" type="button" data-render="SecurityCam.png"><img src="Images/Renders/SecurityCam-Thumb.png" class="RenderImg" alt="Security camera render"></button>
+				<button class="RenderLink" type="button" data-render="Planet.png"><img src="Images/Renders/Planet-Thumb.png" class="RenderImg" alt="Planet render"></button>
+				<button class="RenderLink" type="button" data-render="TableFor2.png"><img src="Images/Renders/TableFor2Thumb.png" class="RenderImg" alt="Table for two render"></button>
+				<button class="RenderLink" type="button" data-render="PotMirror.png"><img src="Images/Renders/PotMirror-Thumb.png" class="RenderImg" alt="Pot and mirror render"></button>
+				<button class="RenderLink" type="button" data-render="FruitBowl.png"><img src="Images/Renders/FruitBowlThumb.png" class="RenderImg" alt="Fruit bowl render"></button>
+				<button class="RenderLink" type="button" data-render="MedicalLab.png"><img src="Images/Renders/MedicalLab-Thumb.png" class="RenderImg" alt="Medical lab render"></button>
+				<button class="RenderLink" type="button" data-render="Bedroom.png"><img src="Images/Renders/BedroomThumb.png" class="RenderImg" alt="Bedroom render"></button>
+				<button class="RenderLink" type="button" data-render="Diamond.png"><img src="Images/Renders/Diamond-Thumb.png" class="RenderImg" alt="Diamond render"></button>
+				<button class="RenderLink" type="button" data-render="NekoRoom.png"><img src="Images/Renders/NekoRoom-Thumb.png" class="RenderImg" alt="Neko room render"></button>
 		</div>
 	</body>
 </html>
