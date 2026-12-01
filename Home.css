@@ -17,13 +17,16 @@
 .WelcomeLead{ max-width:510px; font-size:19px; line-height:1.7; color:#d8d6cf; }
 .WelcomeNote{ max-width:440px; margin:18px 0 22px; color:#aaa99f; font-size:15px; line-height:1.7; }
 .Workbench .TextLink{ display:inline-block; padding:10px 0; color:#dfb77e; text-underline-offset:6px; text-decoration-thickness:1px; }
+.WelcomeActions{ display:flex; flex-wrap:wrap; align-items:center; gap:12px 24px; }
+.Workbench .WorkLink{ display:inline-block; padding:12px 18px; background:#dfb77e; color:#252528; border:1px solid #dfb77e; border-radius:3px; font-weight:600; text-decoration:none; }
+.Workbench .WorkLink:hover{ background:#eed0a5; }
 .WorkbenchFigure{ min-width:0; }
 .WorkbenchFigure > a{ display:block; }
 .WorkbenchFigure img{ display:block; width:100%; height:340px; object-fit:contain; }
 .WorkbenchFigure figcaption{ padding:16px 0; border-top:1px solid #55544d; font-size:14px; }
 .WorkbenchFigure figcaption span{ display:block; margin-bottom:7px; color:#aaa99f; font-family:Consolas, monospace; font-size:12px; }
 .WorkbenchFigure figcaption a{ display:inline-block; margin-left:8px; padding:8px; }
-.ProjectIndex{ margin-top:80px; }
+.ProjectIndex{ margin-top:52px; scroll-margin-top:24px; }
 .SectionHeading{ display:flex; flex-wrap:wrap; gap:12px 24px; justify-content:space-between; align-items:baseline; padding-bottom:24px; }
 .SectionHeading h2{ font-size:27px; font-weight:600; letter-spacing:-0.03em; }
 .SectionHeading > p{ font-size:14px; color:#aaa99f; }
