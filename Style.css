@@ -897,5 +897,114 @@ footer{
 		margin-top:50px;
 	}
 Contact{
-	
+}
+}
+
+/* Responsive navigation: content-sized header avoids overlap when text wraps. */
+@media (max-width: 1100px){
+	body{ margin-top:0; min-height:100%; }
+	header{ position:sticky; height:auto; overflow:visible; }
+	nav{
+		display:flex; flex-direction:column; gap:8px;
+		height:auto; min-width:0; max-width:none;
+		padding:12px 18px; box-sizing:border-box;
+	}
+	.Contact{
+		position:static; display:flex; flex-wrap:wrap;
+		align-items:baseline; gap:4px 16px; width:auto;
+	}
+	.Email, .Number{ clear:none; float:none; font-size:14px; }
+	a.CopyIcon{ display:none; }
+	.NavButtons{
+		display:flex; flex-wrap:wrap; gap:4px 8px;
+		float:none; margin:0;
+	}
+	a.NavButton{
+		display:flex; align-items:center; justify-content:center;
+		min-height:44px; max-height:none; margin:0; padding:0 10px;
+		font-size:14px; letter-spacing:0.02em; box-sizing:border-box;
+	}
+	.MainContainer{ min-width:0; max-width:1200px; width:auto; margin:18px; }
+	.MainTitle, .MainSection, .MainTitleSection{
+		box-sizing:border-box; width:100%; margin:18px 0; padding:20px; font-size:17px;
+	}
+	.LanguagesImg, .SkillsImg{ width:100%; }
+	/* Let the model, caption and touch strip have their own space. */
+	.ModelsPage{ display:flex; flex-direction:column; }
+	.ModelsPage header{ order:0; flex:none; }
+	.ModelViewer{
+		order:1; position:relative; top:auto; left:auto; display:block;
+		width:100%; min-width:0; max-width:none;
+		height:60vh; height:60svh; min-height:260px; max-height:700px;
+	}
+	.ModelSideBar{
+		order:2; position:relative; top:auto; left:auto; right:auto; bottom:auto;
+		display:flex; gap:10px; flex:none; max-width:100%;
+		overflow-x:auto; padding:12px 16px; box-sizing:border-box;
+		background:#1e1e22; overscroll-behavior-x:contain;
+	}
+	a.ModelImgLinkVert{
+		flex:0 0 64px; width:64px; height:64px; margin:0; float:none; opacity:0.85;
+	}
+	.ModelInfo{
+		order:3; position:relative; right:auto; bottom:auto;
+		width:100%; padding:18px 22px 28px; pointer-events:auto;
+	}
+	.ModelInfo h1{ font-size:24px; }
+	.ModelInfo p{ font-size:15px; }
+}
+a.NavButton:focus-visible, a.ModelImgLinkVert:focus-visible{
+	outline:2px solid white; outline-offset:-2px;
+}
+a.ModelImgLinkVert[aria-current="true"]{ opacity:1; outline:2px solid #b8dcff; outline-offset:-2px; }
+
+/* A bounded image and scrollable caption keep every gallery control reachable. */
+.render-gallery{ box-sizing:border-box; }
+.gallery-figure{
+	min-width:0; display:flex; flex-direction:column;
+	max-height:calc(100vh - 112px); max-height:calc(100dvh - 112px);
+}
+#gallery-image{
+	min-height:0; flex:1 1 auto; box-sizing:border-box; align-self:center;
+	max-height:calc(100vh - 230px); max-height:calc(100dvh - 230px);
+}
+.gallery-caption{ flex:0 1 auto; overflow-y:auto; min-height:48px; }
+.gallery-close, .gallery-navigation{ min-width:44px; min-height:44px; }
+#gallery-image{ touch-action:pan-y pinch-zoom; }
+
+@media (max-width: 800px){
+	.RendersClosing{ grid-template-columns:1fr; gap:20px; padding:44px 22px; }
+	.RenderLink{ min-width:50%; max-width:50%; }
+	.HomeHeroCopy{ padding:32px 22px 26px; }
+	.HomeHero h1, .ProgrammingHero h1{ font-size:clamp(32px, 9vw, 52px); overflow-wrap:anywhere; }
+	.HomeLead, .ProgrammingLead{ font-size:18px; }
+	.HomeServiceCard, .ProgrammingFocusGrid article{ min-height:0; }
+	.ProgrammingCodePreview{ grid-template-columns:24px minmax(0,1fr); font-size:13px; padding:24px 16px; }
+	.ProgrammingCodePreview code{ overflow-wrap:anywhere; }
+	.render-gallery{ padding:60px 12px 68px; }
+	.gallery-figure{ width:100%; margin:0; max-height:calc(100dvh - 128px); }
+	#gallery-image{ max-height:calc(100vh - 250px); max-height:calc(100dvh - 250px); }
+	.gallery-navigation{ position:absolute; bottom:max(12px, env(safe-area-inset-bottom)); top:auto; font-size:26px; padding:8px 14px; }
+	.gallery-previous{ left:calc(50% - 62px); }
+	.gallery-next{ right:calc(50% - 62px); }
+	.gallery-close{ top:max(8px, env(safe-area-inset-top)); right:12px; font-size:30px; padding:7px 13px; }
+	#gallery-title{ font-size:21px; }
+	#gallery-description{ font-size:14px; }
+}
+@media (max-width: 480px){
+	nav{ padding:10px 12px; }
+	.NavButtons{ display:grid; grid-template-columns:1fr 1fr; gap:0 6px; }
+	a.NavButton{ justify-content:flex-start; padding:0 6px; }
+	.HomePage, .ProgrammingPage{ padding-left:12px; padding-right:12px; }
+}
+@media (max-height: 500px) and (orientation: landscape){
+	header{ position:relative; }
+	.render-gallery{ padding:12px 64px; }
+	.gallery-figure{ max-height:calc(100dvh - 24px); }
+	#gallery-image{ max-height:calc(100dvh - 115px); }
+	.gallery-navigation{ top:calc(50% - 24px); bottom:auto; }
+	.gallery-previous{ left:8px; }
+	.gallery-next{ right:8px; }
+	.gallery-close{ right:8px; top:4px; }
+	#gallery-title{ margin-top:4px; font-size:18px; }
 }

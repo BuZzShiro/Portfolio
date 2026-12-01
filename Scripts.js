@@ -11,6 +11,10 @@ function updateModelInfo(modelPath) {
   var title = document.getElementById("model-title");
   var description = document.getElementById("model-description");
 
+  document.querySelectorAll(".ModelImgLinkVert[data-model]").forEach(function (link) {
+    if (link === modelLink) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
+  });
   if (modelLink && title && description) {
     title.textContent = modelLink.dataset.title;
     description.textContent = modelLink.dataset.description;
@@ -18,6 +22,15 @@ function updateModelInfo(modelPath) {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".ModelImgLinkVert[data-model]").forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      event.preventDefault();
+      ChangeModel(link.dataset.model);
+    });
+  });
+  var viewer = document.getElementById("MViewer");
+  if (viewer) updateModelInfo(viewer.getAttribute("src"));
+
   var gallery = document.getElementById("render-gallery");
   if (!gallery) {
     return;
@@ -76,6 +89,20 @@ document.addEventListener("DOMContentLoaded", function () {
     showImage(currentIndex + 1);
   });
 
+  // Single-finger horizontal swipes leave vertical scrolling and pinch zoom alone.
+  var swipeStart = null;
+  image.addEventListener("touchstart", function (event) {
+    swipeStart = event.touches.length === 1 ? { x: event.touches[0].clientX, y: event.touches[0].clientY } : null;
+  }, { passive: true });
+  image.addEventListener("touchcancel", function () { swipeStart = null; }, { passive: true });
+  image.addEventListener("touchend", function (event) {
+    if (!swipeStart || event.touches.length || !event.changedTouches.length) return;
+    var dx = event.changedTouches[0].clientX - swipeStart.x;
+    var dy = event.changedTouches[0].clientY - swipeStart.y;
+    swipeStart = null;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) showImage(currentIndex + (dx < 0 ? 1 : -1));
+  }, { passive: true });
+
   closeButton.addEventListener("click", closeGallery);
   gallery.addEventListener("click", function (event) {
     if (event.target === gallery) {
@@ -88,7 +115,12 @@ document.addEventListener("DOMContentLoaded", function () {
       return;
     }
 
-    if (event.key === "Escape") {
+    if (event.key === "Tab") {
+      var controls = [closeButton, previousButton, nextButton];
+      var position = controls.indexOf(document.activeElement);
+      event.preventDefault();
+      controls[(position + (event.shiftKey ? -1 : 1) + controls.length) % controls.length].focus();
+    } else if (event.key === "Escape") {
       closeGallery();
     } else if (event.key === "ArrowLeft") {
       showImage(currentIndex - 1);
