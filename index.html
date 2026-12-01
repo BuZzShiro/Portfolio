@@ -1,97 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
-
-	<head>
-		<title>Portfolio - Home</title>
-		<meta http-equiv="content-type" content="text/html;charset=utf-8" />
-		<meta name="generator" content="Geany 1.37.1" />
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link href="Style.css?v=mobile-20261201" rel="stylesheet">
-		<script src="Scripts.js?v=mobile-20261201"></script>
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
-		<!-- FavIcon -->
-		<link rel="apple-touch-icon" sizes="180x180" href="Images/FavIcon/apple-touch-icon.png">
-		<link rel="icon" type="image/png" sizes="32x32" href="Images/FavIcon/favicon-32x32.png">
-		<link rel="icon" type="image/png" sizes="16x16" href="Images/FavIcon/favicon-16x16.png">
-		<link rel="manifest" href="Images/FavIcon/site.webmanifest">
-		<meta name="msapplication-TileColor" content="#da532c">
-		<meta name="theme-color" content="#ffffff">
-	</head>
-	<body>
-		<Header>
-			<Nav>
-				<div class="Contact">
-					<P class="Email">BuZzShiro@gmail.com</p>
-					<a href="#" class="CopyIcon"></a>
-					<P class="Number">07749024420</p>
-				</div>
-				<div class="NavButtons">
-					<a href="/Portfolio" class="NavButton">HOME</a>
-					<a href="/Portfolio/Models" class="NavButton">MODELS</a>
-					<a href="/Portfolio/Renders" class="NavButton">RENDERS</a>
-					<!--<a href="/Portfolio/Unity" class="NavButton">UNITY</a>-->
-					<a href="/Portfolio/Programming" class="NavButton">PROGRAMMING</a>
-				</div>
-			</Nav>
-		</Header>
-			<main class="HomePage">
-				<section class="HomeHero">
-					<div class="HomeHeroCopy">
-						<p class="HomeEyebrow">CREATIVE TECHNOLOGIST &amp; DIGITAL ARTIST</p>
-						<h1>Designing worlds, systems, and experiences.</h1>
-						<p class="HomeLead">I combine 3D art, software development, and game design to turn ideas into polished, interactive work.</p>
-						<div class="HomeActions">
-							<a href="/Portfolio/Models" class="HomeButton HomeButtonPrimary">Explore 3D Models</a>
-							<a href="/Portfolio/Programming" class="HomeButton HomeButtonSecondary">View Programming Work</a>
-						</div>
-					</div>
-					<div class="HomeHeroVisual" aria-hidden="true">
-						<img src="Images/SideTableLarge.png" alt="">
-					</div>
-				</section>
-
-				<section class="HomeIntro">
-					<p class="HomeEyebrow">WHAT I DO</p>
-					<h2>Creative work with technical depth.</h2>
-					<p>I create assets, tools, and interactive experiences across art and technology. My work ranges from detailed 3D models and final renders to software projects, Unity games, and clear, versatile vector artwork.</p>
-				</section>
-
-				<section class="HomeServices" aria-label="Creative disciplines">
-					<article class="HomeServiceCard">
-						<span class="HomeServiceNumber">01</span>
-						<h3>3D Modelling &amp; Rendering</h3>
-						<p>Building game-ready and presentation-focused assets with attention to form, materials, lighting, and detail.</p>
-						<a href="/Portfolio/Models">View models <span aria-hidden="true">&rarr;</span></a>
-					</article>
-					<article class="HomeServiceCard">
-						<span class="HomeServiceNumber">02</span>
-						<h3>Programming &amp; Tools</h3>
-						<p>Developing practical software and interactive systems that balance clean implementation with a strong user experience.</p>
-						<a href="/Portfolio/Programming">View programming <span aria-hidden="true">&rarr;</span></a>
-					</article>
-					<article class="HomeServiceCard">
-						<span class="HomeServiceNumber">03</span>
-						<h3>Unity Game Development</h3>
-						<p>Creating gameplay, environments, and supporting systems in Unity, from early prototypes to complete playable ideas.</p>
-						<a href="/Portfolio/Programming">See development work <span aria-hidden="true">&rarr;</span></a>
-					</article>
-					<article class="HomeServiceCard">
-						<span class="HomeServiceNumber">04</span>
-						<h3>2D Vector Art</h3>
-						<p>Designing crisp, scalable graphics, icons, and visual assets with an emphasis on clarity and character.</p>
-						<a href="/Portfolio/Renders">View visual work <span aria-hidden="true">&rarr;</span></a>
-					</article>
-				</section>
-
-				<section class="HomeClosing">
-					<div>
-						<p class="HomeEyebrow">PORTFOLIO</p>
-						<h2>Explore the work.</h2>
-					</div>
-					<p>Browse my models, renders, and programming projects to see how I combine visual craft with technical problem-solving.</p>
-				</section>
-			</main>
-	</body>
+<head>
+	<title>BuZzShiro | Code, models &amp; experiments</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="A personal collection of programming projects, 3D models and renders by BuZzShiro.">
+	<link href="Style.css?v=home-20261201" rel="stylesheet">
+	<link href="Home.css?v=home-20261201" rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+	<link rel="apple-touch-icon" sizes="180x180" href="Images/FavIcon/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="Images/FavIcon/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="Images/FavIcon/favicon-16x16.png">
+	<link rel="manifest" href="Images/FavIcon/site.webmanifest">
+	<meta name="theme-color" content="#252528">
+</head>
+<body class="PersonalHome">
+	<header>
+		<nav aria-label="Main navigation">
+			<div class="Contact">
+				<a class="Email" href="mailto:BuZzShiro@gmail.com">BuZzShiro@gmail.com</a>
+				<p class="Number">07749024420</p>
+			</div>
+			<div class="NavButtons">
+				<a href="/Portfolio" class="NavButton" aria-current="page">HOME</a>
+				<a href="/Portfolio/Models" class="NavButton">MODELS</a>
+				<a href="/Portfolio/Renders" class="NavButton">RENDERS</a>
+				<a href="/Portfolio/Programming" class="NavButton">PROGRAMMING</a>
+			</div>
+		</nav>
+	</header>
+	<main class="Workbench">
+		<section class="Welcome" aria-labelledby="welcome-title">
+			<div>
+				<p class="NotebookLabel">BuZzShiro / personal portfolio</p>
+				<h1 id="welcome-title">I write code.<br>I make things in 3D.</h1>
+				<p class="WelcomeLead">Sometimes those two things meet in a game. This is where I keep my programming projects, models, and renders.</p>
+				<p class="WelcomeNote">Have a look around. The work says more than a list of skills ever could.</p>
+				<a class="TextLink" href="/Portfolio/Programming">Start with the code <span aria-hidden="true">&rarr;</span></a>
+			</div>
+			<figure class="WorkbenchFigure">
+				<a href="/Portfolio/Models" aria-label="Explore my 3D models, including this side table">
+					<img src="Images/SideTableLarge.png" alt="A 3D model of a side table">
+				</a>
+				<figcaption><span>From the model collection</span> Side table <a href="/Portfolio/Models" aria-label="View side table and other models">&nearr;</a></figcaption>
+			</figure>
+		</section>
+		<section class="ProjectIndex" aria-labelledby="projects-title">
+			<div class="SectionHeading">
+				<h2 id="projects-title">Things I've made</h2>
+				<p>Code, objects, and a few imagined places.</p>
+			</div>
+			<article class="ProjectRow">
+				<p class="NotebookLabel">Code / Unity</p>
+				<div><h3><a href="/Portfolio/Programming">Programming &amp; games <span aria-hidden="true">&rarr;</span></a></h3><p>The software side of my work: programming projects, tools, and game development in Unity.</p></div>
+			</article>
+			<article class="ProjectRow">
+				<p class="NotebookLabel">3D / Objects</p>
+				<div><h3><a href="/Portfolio/Models">Models you can look around <span aria-hidden="true">&rarr;</span></a></h3><p>Furniture, buildings, and everyday objects. Open the viewer and take a closer look from another angle.</p></div>
+			</article>
+			<article class="ProjectRow RenderProject">
+				<a class="RenderPreview" href="/Portfolio/Renders"><img src="Images/Renders/BedroomThumb.png" alt="Bedroom scene from my render collection" loading="lazy"></a>
+				<div><p class="NotebookLabel">3D / Scenes</p><h3><a href="/Portfolio/Renders">Renders &amp; imagined spaces <span aria-hidden="true">&rarr;</span></a></h3><p>The finished images: rooms, props, and scenes brought together with materials and lighting.</p></div>
+			</article>
+		</section>
+		<section class="HomeSignoff" aria-labelledby="contact-title">
+			<h2 id="contact-title">Want to talk about something here?</h2>
+			<a class="TextLink" href="mailto:BuZzShiro@gmail.com">Drop me an email <span aria-hidden="true">&nearr;</span></a>
+		</section>
+	</main>
+</body>
 </html>
