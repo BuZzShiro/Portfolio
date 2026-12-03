@@ -1,14 +1,7 @@
-/* Loaded only by the homepage so gallery and programming layouts stay untouched. */
-.PersonalHome{ margin-top:0; color:#eeeae2; }
-.PersonalHome header{ position:relative; height:auto; background:transparent; border-bottom:1px solid #454541; }
-.PersonalHome nav{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:20px; max-width:1120px; min-width:0; height:auto; margin:auto; padding:24px 28px; box-sizing:border-box; }
-.PersonalHome .Contact{ position:static; width:auto; }
-.PersonalHome .Email{ float:none; font-size:16px; text-decoration:none; }
-.PersonalHome .Number{ float:none; font-size:13px; color:#aaa99f; margin-top:5px; }
-.PersonalHome .NavButtons{ display:flex; flex-wrap:wrap; gap:4px 18px; margin:0; float:none; }
-.PersonalHome a.NavButton{ display:inline-flex; align-items:center; min-height:44px; max-height:none; margin:0; padding:0; font-size:12px; letter-spacing:0.06em; }
-.PersonalHome a[aria-current="page"]{ color:#dfb77e; text-decoration:underline; text-underline-offset:7px; }
-.PersonalHome a:focus-visible{ outline:2px solid #dfb77e; outline-offset:5px; }
+/* Header and responsive navigation use the shared rules in Style.css. */
+.Workbench{ color:#eeeae2; }
+.PersonalHome a.Email{ text-decoration:none; }
+.PersonalHome .Workbench a:focus-visible{ outline:2px solid #dfb77e; outline-offset:5px; }
 .Workbench{ max-width:1064px; margin:auto; padding:64px 28px 44px; }
 .Workbench a{ color:inherit; }
 .Welcome{ display:grid; grid-template-columns:minmax(0, 1.35fr) minmax(0, 1fr); gap:52px; align-items:center; }
@@ -26,7 +19,7 @@
 .WorkbenchFigure figcaption{ padding:16px 0; border-top:1px solid #55544d; font-size:14px; }
 .WorkbenchFigure figcaption span{ display:block; margin-bottom:7px; color:#aaa99f; font-family:Consolas, monospace; font-size:12px; }
 .WorkbenchFigure figcaption a{ display:inline-block; margin-left:8px; padding:8px; }
-.ProjectIndex{ margin-top:52px; scroll-margin-top:24px; }
+.ProjectIndex{ margin-top:52px; scroll-margin-top:154px; }
 .SectionHeading{ display:flex; flex-wrap:wrap; gap:12px 24px; justify-content:space-between; align-items:baseline; padding-bottom:24px; }
 .SectionHeading h2{ font-size:27px; font-weight:600; letter-spacing:-0.03em; }
 .SectionHeading > p{ font-size:14px; color:#aaa99f; }
@@ -43,14 +36,12 @@
 .HomeSignoff{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; margin-top:40px; padding-top:28px; border-top:1px solid #454541; }
 .HomeSignoff h2{ font-size:18px; font-weight:400; }
 @media (max-width:700px){
-	.PersonalHome nav{ align-items:flex-start; padding:16px 22px; gap:12px; }
-	.PersonalHome .NavButtons{ gap:4px 16px; }
 	.Workbench{ padding:38px 22px; }
 	.Welcome{ grid-template-columns:1fr; gap:28px; }
 	.WelcomeLead{ font-size:18px; }
 	.WorkbenchFigure{ width:100%; max-width:390px; justify-self:center; }
 	.WorkbenchFigure img{ height:260px; }
-	.ProjectIndex{ margin-top:48px; }
+	.ProjectIndex{ margin-top:48px; scroll-margin-top:100px; }
 	.ProjectRow{ grid-template-columns:1fr; gap:12px; padding:25px 0; }
 	.RenderPreview{ max-width:390px; }
 	.ProjectRow h3{ font-size:21px; }
