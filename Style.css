@@ -8,7 +8,7 @@ font-family: 'Open Sans', sans-serif;
 	--NavBarButtonSize:30px;
 	--SideBarWidth:100px;
 	--PageColour:rgba(37,37,40,1);
-	--HeaderColour:rgba(30,30,30,1);
+	--HeaderColour:#171222;
 }
 html{
 	height:100%;
