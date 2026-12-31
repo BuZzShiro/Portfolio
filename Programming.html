@@ -18,6 +18,12 @@
 		<link rel="manifest" href="Images/FavIcon/site.webmanifest">
 		<meta name="msapplication-TileColor" content="#da532c">
 		<meta name="theme-color" content="#ffffff">
+		<style>
+			.HorizonArt{ display:block; position:relative; aspect-ratio:16/10; min-height:100%; }
+			.HorizonArt img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+			.HorizonLink{ color:#c4b5ff; text-decoration:underline; text-underline-offset:5px; }
+			.HorizonLink:hover{ color:white; }
+		</style>
 	</head>
 	<body>
 		<Header>
@@ -49,17 +55,14 @@
 				</div>
 			</section>
 
-			<section class="ProgrammingVideoPlaceholder" aria-labelledby="programming-video-title">
-				<div class="ProgrammingCodePreview" aria-hidden="true">
-					<span>01</span><code>public class GameplaySystem</code>
-					<span>02</span><code>{</code>
-					<span>03</span><code>&nbsp;&nbsp;Build ideas into play.</code>
-					<span>04</span><code>}</code>
-				</div>
+			<section class="ProgrammingVideoPlaceholder" aria-labelledby="horizon-title">
+				<a class="HorizonArt" href="ZeroHorizon/" aria-label="View Zero Horizon">
+					<img src="ZeroHorizon/assets/fleet.webp" alt="A fleet defending the relay in Zero Horizon">
+				</a>
 				<div class="ProgrammingVideoCopy">
-					<p class="ProgrammingEyebrow">COMING SOON</p>
-					<h2 id="programming-video-title">New programming walkthrough in production.</h2>
-					<p>This space is reserved for a future video showing a project, the decisions behind it, and the development process from concept to implementation.</p>
+					<p class="ProgrammingEyebrow">BROWSER GAME / 1–8 PLAYERS</p>
+					<h2 id="horizon-title"><a class="HorizonLink" href="ZeroHorizon/">Zero Horizon <span aria-hidden="true">&rarr;</span></a></h2>
+					<p>What happens when a pilot loses connection mid-wave? See how I tested reconnects, try the flight interface and watch the game in action.</p>
 				</div>
 			</section>
 

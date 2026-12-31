@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 886 62" fill-rule="evenodd">
+<defs>
+<linearGradient id="mist" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff"/><stop offset=".68" stop-color="#f8faff"/><stop offset="1" stop-color="#d6dcfb"/></linearGradient>
+<linearGradient id="violet" x1=".13" x2=".24" y1="0" y2="1"><stop stop-color="#c7b1ff"/><stop offset=".4" stop-color="#b497ff"/><stop offset="1" stop-color="#9667ff"/></linearGradient>
+<path id="z" d="M0 0H72V14L27 47H72V62H0V48L45 15H0Z"/>
+<path id="o" d="M11 0H64L75 11V51L64 62H11L0 51V11ZM20 15L17 18V44L20 47H55L58 44V18L55 15Z"/>
+<path id="r" d="M0 0H62L73 11V31L63 41H55L76 62H53L34 42H17V62H0ZM17 15V28H53L56 25V18L53 15Z"/>
+</defs>
+<g transform="translate(11 0) skewX(-10)">
+<g fill="url(#mist)">
+<use href="#z"/>
+<path transform="translate(81)" d="M0 0H66V14H0ZM0 24H59V38H0ZM0 48H66V62H0Z"/>
+<use href="#r" x="156"/><use href="#o" x="238"/>
+</g>
+<g fill="url(#violet)">
+<path d="M354 0H371V23H410V0H427V62H410V39H371V62H354Z"/>
+<use href="#o" x="437"/><use href="#r" x="522"/>
+<path d="M607 0H625V62H607Z"/>
+<use href="#z" x="635"/><use href="#o" x="716"/>
+<path d="M801 0H820L858 40V0H875V62H856L818 22V62H801Z"/>
+</g></g></svg>
