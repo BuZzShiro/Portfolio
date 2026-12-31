@@ -11,6 +11,12 @@ font-family: 'Open Sans', sans-serif;
 	--HeaderColour:#171222;
 }
 .ModelsPage{ --PageColour:#191426; }
+.ModelsPage, .PortfolioIntro{
+	background:
+		radial-gradient(ellipse at 50% 110%, #49316d, transparent 65%),
+		linear-gradient(110deg, #211a32, #2a2040 50%, #211a32);
+}
+.ModelsPage .ModelViewer{ background-color:transparent; }
 html{
 	height:100%;
 	width:100%;

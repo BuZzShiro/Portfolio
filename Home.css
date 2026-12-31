@@ -2,9 +2,6 @@
 .PersonalHome main :is(#zero-horizon,#zero-horizon section){ scroll-margin-top:130px; }
 .PersonalHome a.Email{ text-decoration:none; }
 .PortfolioIntro{
-	background:
-		radial-gradient(ellipse at 50% 110%, #49316d, transparent 65%),
-		linear-gradient(110deg, #211a32, #2a2040 50%, #211a32);
 	padding:clamp(26px, 3vw, 46px) 5vw;
 	text-align:center;
 	border-bottom:1px solid #493661;
