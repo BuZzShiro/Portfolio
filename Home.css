@@ -1,3 +1,14 @@
 .PersonalHome{ --PageColour:#191426; }
 .PersonalHome main :is(#zero-horizon,#zero-horizon section){ scroll-margin-top:130px; }
 .PersonalHome a.Email{ text-decoration:none; }
+.PortfolioIntro{
+	padding:clamp(16px, 2vw, 26px) 6vw;
+	text-align:center;
+	color:#d6cde8;
+	font-size:clamp(15px, 1.2vw, 18px);
+	line-height:1.6;
+}
+.PortfolioIntro strong{ display:block; color:#f7f3ff; font-size:1.3em; }
+.PortfolioIntro a{ color:#c9abff; text-underline-offset:3px; }
+.PortfolioIntro a:hover{ color:white; }
+#zero-horizon #gallery{ margin-bottom:0; padding-bottom:clamp(24px, 3vw, 40px); }
