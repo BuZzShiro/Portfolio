@@ -38,20 +38,6 @@ viewer.addEventListener('touchend', e => {
   const diff = start - e.changedTouches[0].clientX;
   if (Math.abs(diff) > 60 && e.changedTouches.length === 1) selectArt(position + Math.sign(diff));
 }, {passive:true});
-const links = all('.project-links a');
-const sections = links.map(a => one(a.hash));
-function trackSection(){
-  let n = sections.filter(s => s.getBoundingClientRect().top <= innerHeight*.32).length - 1;
-  if (scrollY + innerHeight >= document.documentElement.scrollHeight-4) n=links.length-1;
-  links.forEach((a,i) => {
-    if(i===Math.max(n,0)) a.setAttribute('aria-current','location');
-    else a.removeAttribute('aria-current');
-  });
-}
-addEventListener('scroll',trackSection,{passive:true});
-addEventListener('resize',trackSection);
-trackSection();
-
 // This demonstration is self-contained. It never reads a player's game or save.
 const flight = one('.flight');
 const collapse = one('.tower-toggle');
