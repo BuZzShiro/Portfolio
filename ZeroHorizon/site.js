@@ -1,5 +1,6 @@
-const one = (selector, element = document) => element.querySelector(selector);
-const all = selector => [...document.querySelectorAll(selector)];
+const project = document.querySelector('#zero-horizon');
+const one = (selector, element = project) => element.querySelector(selector);
+const all = selector => [...project.querySelectorAll(selector)];
 const viewer = one('dialog');
 const images = all('.shot img');
 const current = one('#selected');
@@ -37,7 +38,7 @@ viewer.addEventListener('touchend', e => {
   const diff = start - e.changedTouches[0].clientX;
   if (Math.abs(diff) > 60 && e.changedTouches.length === 1) selectArt(position + Math.sign(diff));
 }, {passive:true});
-const links = all('nav a');
+const links = all('.project-links a');
 const sections = links.map(a => one(a.hash));
 function trackSection(){
   let n = sections.filter(s => s.getBoundingClientRect().top <= innerHeight*.32).length - 1;
