@@ -10,6 +10,7 @@ font-family: 'Open Sans', sans-serif;
 	--PageColour:rgba(37,37,40,1);
 	--HeaderColour:#171222;
 }
+.ModelsPage{ --PageColour:#191426; }
 html{
 	height:100%;
 	width:100%;
