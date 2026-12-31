@@ -5,15 +5,14 @@ const viewer = one('dialog');
 const images = all('.shot img');
 const current = one('#selected');
 const phone = matchMedia('(max-width:680px) and (orientation: portrait)');
-const titles = ['Serpent over the reactor','The squadron','Starfighters','Fleet defence'];
 let position = 0;
 function selectArt(index) {
   position = (index + images.length) % images.length;
   const shot = images[position];
   current.src = shot.getAttribute('src');
   current.alt = shot.alt;
-  one('figcaption', viewer).textContent = titles[position];
-  one('.count').textContent = String(position + 1).padStart(2, '0') + ' / 04';
+  one('figcaption', viewer).textContent = shot.closest('.shot').getAttribute('aria-label').replace(/^Expand: /, '');
+  one('.count').textContent = String(position + 1).padStart(2, '0') + ' / ' + String(images.length).padStart(2, '0');
 }
 all('[data-index]').forEach(button => {
   if (button.classList.contains('shot')) {

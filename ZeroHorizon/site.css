@@ -278,4 +278,7 @@ article p{max-width:none;font-size:16px}
 @media(max-width:470px){.brand{font-size:13px}.brand svg{width:15px}}
 @media(max-width:360px){.brand span{display:none}.brand{width:32px}.brand svg{width:22px}}
 
+.gallery.more-art{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}
+.more-art .shot{aspect-ratio:16/9}
+@media(max-width:760px){.gallery.more-art{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:8px}}
 }
