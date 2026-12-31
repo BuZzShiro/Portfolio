@@ -9,6 +9,12 @@
 	text-align:center;
 	border-bottom:1px solid #493661;
 }
+.PortfolioIntro .IntroGreeting{
+	margin-bottom:8px;
+	color:#e1d6f5;
+	font-size:clamp(16px, 1.4vw, 20px);
+	line-height:1.4;
+}
 .PortfolioIntro h1{
 	color:#faf7ff;
 	font-size:clamp(26px, 3.15vw, 48px);
