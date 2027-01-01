@@ -1,42 +1,6 @@
 const project = document.querySelector('#zero-horizon');
 const one = (selector, element = project) => element.querySelector(selector);
 const all = selector => [...project.querySelectorAll(selector)];
-const viewer = one('dialog');
-const images = all('.shot img');
-const current = one('#selected');
-const phone = matchMedia('(max-width:680px) and (orientation: portrait)');
-let position = 0;
-function selectArt(index) {
-  position = (index + images.length) % images.length;
-  const shot = images[position];
-  current.src = shot.getAttribute('src');
-  current.alt = shot.alt;
-  one('figcaption', viewer).textContent = shot.closest('.shot').getAttribute('aria-label').replace(/^Expand: /, '');
-  one('.count').textContent = String(position + 1).padStart(2, '0') + ' / ' + String(images.length).padStart(2, '0');
-}
-all('[data-index]').forEach(button => {
-  if (button.classList.contains('shot')) {
-    button.insertAdjacentHTML('beforeend','<span class="icon-btn" aria-hidden="true"><svg><use href="#expand"></use></svg></span>');
-  }
-  button.onclick = () => {
-    selectArt(button.classList.contains('enlarge') && phone.matches ? 1 : Number(button.dataset.index));
-    viewer.showModal();
-  };
-});
-one('.close').onclick = () => viewer.close();
-one('.viewer-nav button:first-child').onclick = () => selectArt(position - 1);
-one('.viewer-nav button:last-child').onclick = () => selectArt(position + 1);
-viewer.addEventListener('keydown', e => {
-  if (e.key === 'ArrowLeft') selectArt(position - 1);
-  if (e.key === 'ArrowRight') selectArt(position + 1);
-});
-viewer.onclick = e => { if(e.target === viewer) viewer.close() };
-let start;
-viewer.addEventListener('touchstart', e => {start = e.touches[0].clientX}, {passive:true});
-viewer.addEventListener('touchend', e => {
-  const diff = start - e.changedTouches[0].clientX;
-  if (Math.abs(diff) > 60 && e.changedTouches.length === 1) selectArt(position + Math.sign(diff));
-}, {passive:true});
 // This demonstration is self-contained. It never reads a player's game or save.
 const flight = one('.flight');
 const collapse = one('.tower-toggle');

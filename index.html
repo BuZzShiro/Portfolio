@@ -7,7 +7,9 @@
 	<meta name="description" content="Developer and 3D artist working with Python, C++, JavaScript and Unity. Play Zero Horizon and explore my 3D models and renders.">
 	<link href="Style.css?v=intro-gradient" rel="stylesheet">
 	<link href="Home.css?v=intro-4" rel="stylesheet">
-	<script src="Scripts.js?v=nav-20261202" defer></script>
+	<link rel="stylesheet" href="Gallery.css">
+	<script src="Gallery.js" defer></script>
+	<script src="Scripts.js?v=shared-gallery" defer></script>
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 	<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
@@ -17,7 +19,7 @@
 	<link rel="manifest" href="Images/FavIcon/site.webmanifest">
 	<meta name="theme-color" content="#191426">
 	<link rel="stylesheet" href="ZeroHorizon/site.css?v=9">
-	<script type="module" src="ZeroHorizon/site.js?v=7"></script>
+	<script type="module" src="ZeroHorizon/site.js?v=8"></script>
 </head>
 <body class="PersonalHome">
 	<header>
@@ -195,11 +197,6 @@
   </div>
 </section>
 
-<dialog aria-label="Artwork viewer">
-  <button class="icon-btn close" aria-label="Close gallery"><svg><use href="#close"/></svg></button>
-  <figure><img id="selected" alt=""><figcaption aria-live="polite"></figcaption></figure>
-  <div class="viewer-nav"><button class="icon-btn" aria-label="Previous artwork"><svg><use href="#prev"/></svg></button><span class="count"></span><button class="icon-btn" aria-label="Next artwork"><svg><use href="#next"/></svg></button></div>
-</dialog>
 <dialog class="cinema" aria-labelledby="trailer-title">
   <div class="cinema-body">
     <div class="cinema-bar">

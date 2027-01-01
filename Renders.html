@@ -6,8 +6,10 @@
 		<meta http-equiv="content-type" content="text/html;charset=utf-8" />
 		<meta name="generator" content="Geany 1.37.1" />
 		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<link href="Style.css?v=renders-grid" rel="stylesheet">
-			<script src="Scripts.js?v=mobile-20261201" defer></script>
+		<link href="Style.css?v=shared-gallery" rel="stylesheet">
+		<link rel="stylesheet" href="Gallery.css">
+		<script src="Gallery.js" defer></script>
+		<script src="Scripts.js?v=shared-gallery" defer></script>
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
@@ -20,19 +22,6 @@
 		<meta name="theme-color" content="#191426">
 	</head>
 	<body class="RendersPage">
-			<div id="render-gallery" class="render-gallery" role="dialog" aria-modal="true" aria-label="Render image gallery" aria-hidden="true">
-				<button class="gallery-close" type="button" aria-label="Close gallery">&times;</button>
-				<button class="gallery-navigation gallery-previous" type="button" aria-label="Previous image">&#10094;</button>
-				<figure class="gallery-figure">
-					<img id="gallery-image" src="" alt="">
-					<figcaption class="gallery-caption">
-						<p id="gallery-counter"></p>
-						<h2 id="gallery-title"></h2>
-						<p id="gallery-description"></p>
-					</figcaption>
-				</figure>
-				<button class="gallery-navigation gallery-next" type="button" aria-label="Next image">&#10095;</button>
-			</div>
 		<Header>
 			<Nav>
 				<div class="Contact">
@@ -49,18 +38,18 @@
 		</Header>
 		<main class="RenderMain" aria-label="3D renders">
 				<!-- Update each data-title and data-description to change the gallery captions. -->
-				<button class="RenderLink" type="button" data-render="ZeroBioRoom.png" data-title="Zero Bio Room" data-description="An atmospheric interior study with a moody library setting."><img src="Images/Renders/ZeroBioRoom-Thumb.png" class="RenderImg" alt="Zero Bio Room render"></button>
-				<button class="RenderLink" type="button" data-render="Museum.png" data-title="Museum" data-description="A gallery-space render focused on lighting, materials, and composition."><img src="Images/Renders/Museum-Thumb.png" class="RenderImg" alt="Museum render"></button>
-				<button class="RenderLink" type="button" data-render="Room.png" data-title="Room" data-description="A detailed room scene exploring architectural materials and ambient lighting."><img src="Images/Renders/Room-Thumb.png" class="RenderImg" alt="Room render"></button>
-				<button class="RenderLink" type="button" data-render="SecurityCam.png" data-title="Security Camera" data-description="A product-style render of a surveillance camera with dramatic contrast."><img src="Images/Renders/SecurityCam-Thumb.png" class="RenderImg" alt="Security camera render"></button>
-				<button class="RenderLink" type="button" data-render="Planet.png" data-title="Planet" data-description="A cosmic scene built around a fractured, glowing planetary surface."><img src="Images/Renders/Planet-Thumb.png" class="RenderImg" alt="Planet render"></button>
-				<button class="RenderLink" type="button" data-render="TableFor2.png" data-title="Table for Two" data-description="An intimate dining scene with a city view and warm interior lighting."><img src="Images/Renders/TableFor2Thumb.png" class="RenderImg" alt="Table for two render"></button>
-				<button class="RenderLink" type="button" data-render="PotMirror.png" data-title="Pot and Mirror" data-description="A still-life study balancing reflective surfaces and patterned light."><img src="Images/Renders/PotMirror-Thumb.png" class="RenderImg" alt="Pot and mirror render"></button>
-				<button class="RenderLink" type="button" data-render="FruitBowl.png" data-title="Fruit Bowl" data-description="A stylised fruit arrangement with soft daylight and detailed materials."><img src="Images/Renders/FruitBowlThumb.png" class="RenderImg" alt="Fruit bowl render"></button>
-				<button class="RenderLink" type="button" data-render="MedicalLab.png" data-title="Medical Lab" data-description="A clean interior environment designed around functional forms and light."><img src="Images/Renders/MedicalLab-Thumb.png" class="RenderImg" alt="Medical lab render"></button>
-				<button class="RenderLink" type="button" data-render="Bedroom.png" data-title="Bedroom" data-description="A cosy bedroom environment with layered textures and natural light."><img src="Images/Renders/BedroomThumb.png" class="RenderImg" alt="Bedroom render"></button>
-				<button class="RenderLink" type="button" data-render="Diamond.png" data-title="Diamond" data-description="A gemstone material study with refracted colour and reflective detail."><img src="Images/Renders/Diamond-Thumb.png" class="RenderImg" alt="Diamond render"></button>
-				<button class="RenderLink" type="button" data-render="NekoRoom.png" data-title="Neko Room" data-description="A playful pastel interior created with a cute character-inspired theme."><img src="Images/Renders/NekoRoom-Thumb.png" class="RenderImg" alt="Neko room render"></button>
+				<button class="RenderLink" type="button" data-render="ZeroBioRoom.webp" data-title="Zero Bio Room" data-description="An atmospheric interior study with a moody library setting."><img src="Images/Renders/ZeroBioRoom-Thumb.png" class="RenderImg" alt="Zero Bio Room render"></button>
+				<button class="RenderLink" type="button" data-render="Museum.webp" data-title="Museum" data-description="A gallery-space render focused on lighting, materials, and composition."><img src="Images/Renders/Museum-Thumb.png" class="RenderImg" alt="Museum render"></button>
+				<button class="RenderLink" type="button" data-render="Room.webp" data-title="Room" data-description="A detailed room scene exploring architectural materials and ambient lighting."><img src="Images/Renders/Room-Thumb.png" class="RenderImg" alt="Room render"></button>
+				<button class="RenderLink" type="button" data-render="SecurityCam.webp" data-title="Security Camera" data-description="A product-style render of a surveillance camera with dramatic contrast."><img src="Images/Renders/SecurityCam-Thumb.png" class="RenderImg" alt="Security camera render"></button>
+				<button class="RenderLink" type="button" data-render="Planet.webp" data-title="Planet" data-description="A cosmic scene built around a fractured, glowing planetary surface."><img src="Images/Renders/Planet-Thumb.png" class="RenderImg" alt="Planet render"></button>
+				<button class="RenderLink" type="button" data-render="TableFor2.webp" data-title="Table for Two" data-description="An intimate dining scene with a city view and warm interior lighting."><img src="Images/Renders/TableFor2Thumb.png" class="RenderImg" alt="Table for two render"></button>
+				<button class="RenderLink" type="button" data-render="PotMirror.webp" data-title="Pot and Mirror" data-description="A still-life study balancing reflective surfaces and patterned light."><img src="Images/Renders/PotMirror-Thumb.png" class="RenderImg" alt="Pot and mirror render"></button>
+				<button class="RenderLink" type="button" data-render="FruitBowl.webp" data-title="Fruit Bowl" data-description="A stylised fruit arrangement with soft daylight and detailed materials."><img src="Images/Renders/FruitBowlThumb.png" class="RenderImg" alt="Fruit bowl render"></button>
+				<button class="RenderLink" type="button" data-render="MedicalLab.webp" data-title="Medical Lab" data-description="A clean interior environment designed around functional forms and light."><img src="Images/Renders/MedicalLab-Thumb.png" class="RenderImg" alt="Medical lab render"></button>
+				<button class="RenderLink" type="button" data-render="Bedroom.webp" data-title="Bedroom" data-description="A cosy bedroom environment with layered textures and natural light."><img src="Images/Renders/BedroomThumb.png" class="RenderImg" alt="Bedroom render"></button>
+				<button class="RenderLink" type="button" data-render="Diamond.webp" data-title="Diamond" data-description="A gemstone material study with refracted colour and reflective detail."><img src="Images/Renders/Diamond-Thumb.png" class="RenderImg" alt="Diamond render"></button>
+				<button class="RenderLink" type="button" data-render="NekoRoom.webp" data-title="Neko Room" data-description="A playful pastel interior created with a cute character-inspired theme."><img src="Images/Renders/NekoRoom-Thumb.png" class="RenderImg" alt="Neko room render"></button>
 		</main>
 	</body>
 </html>

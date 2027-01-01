@@ -239,78 +239,6 @@ a.NavButton:active{
 	outline:3px solid rgba(255,255,255,1);
 	outline-offset:-3px;
 }
-.render-gallery{
-	display:none;
-	align-items:center;
-	justify-content:center;
-	position:fixed;
-	inset:0;
-	z-index:10;
-	padding:24px;
-	background:rgba(0,0,0,0.9);
-}
-.render-gallery.is-open{
-	display:flex;
-}
-.gallery-open{
-	overflow:hidden;
-}
-.gallery-figure{
-	max-width:min(100%, 1100px);
-	max-height:calc(100vh - 48px);
-	margin:0 16px;
-	text-align:center;
-	color:white;
-}
-#gallery-image{
-	display:block;
-	max-width:100%;
-	max-height:calc(100vh - 90px);
-	border:2px solid rgba(255,255,255,0.55);
-	object-fit:contain;
-}
-.gallery-caption{
-	padding-top:10px;
-}
-#gallery-counter{
-	margin:0;
-	font-size:16px;
-}
-#gallery-title{
-	margin:8px 0 0;
-	font-size:24px;
-	font-weight:600;
-}
-#gallery-description{
-	max-width:760px;
-	margin:6px auto 0;
-	font-size:16px;
-	line-height:1.45;
-}
-.gallery-navigation,
-.gallery-close{
-	border:0;
-	background:rgba(255,255,255,0.12);
-	color:white;
-	cursor:pointer;
-	font-size:48px;
-	line-height:1;
-	padding:12px 18px;
-	transition:background-color 0.15s ease;
-}
-.gallery-navigation:hover,
-.gallery-navigation:focus-visible,
-.gallery-close:hover,
-.gallery-close:focus-visible{
-	background:rgba(255,255,255,0.3);
-	outline:2px solid white;
-}
-.gallery-close{
-	position:absolute;
-	top:18px;
-	right:18px;
-	font-size:40px;
-}
 @media (max-width: 700px){
 	.ModelInfo{
 		right:14px;
@@ -320,16 +248,6 @@ a.NavButton:active{
 	}
 	.ModelInfo h1{
 		font-size:22px;
-	}
-	.render-gallery{
-		padding:12px;
-	}
-	.gallery-figure{
-		margin:0 4px;
-	}
-	.gallery-navigation{
-		font-size:32px;
-		padding:8px 11px;
 	}
 }
 .modal {
@@ -966,19 +884,6 @@ a.NavButton:focus-visible, a.ModelImgLinkVert:focus-visible{
 }
 a.ModelImgLinkVert[aria-current="true"]{ opacity:1; outline:2px solid #b8dcff; outline-offset:-2px; }
 
-/* A bounded image and scrollable caption keep every gallery control reachable. */
-.render-gallery{ box-sizing:border-box; }
-.gallery-figure{
-	min-width:0; display:flex; flex-direction:column;
-	max-height:calc(100vh - 112px); max-height:calc(100dvh - 112px);
-}
-#gallery-image{
-	min-height:0; flex:1 1 auto; box-sizing:border-box; align-self:center;
-	max-height:calc(100vh - 230px); max-height:calc(100dvh - 230px);
-}
-.gallery-caption{ flex:0 1 auto; overflow-y:auto; min-height:48px; }
-.gallery-close, .gallery-navigation{ min-width:44px; min-height:44px; }
-#gallery-image{ touch-action:pan-y pinch-zoom; }
 
 @media (max-width: 800px){
 	.HomeHeroCopy{ padding:32px 22px 26px; }
@@ -987,15 +892,6 @@ a.ModelImgLinkVert[aria-current="true"]{ opacity:1; outline:2px solid #b8dcff; o
 	.HomeServiceCard, .ProgrammingFocusGrid article{ min-height:0; }
 	.ProgrammingCodePreview{ grid-template-columns:24px minmax(0,1fr); font-size:13px; padding:24px 16px; }
 	.ProgrammingCodePreview code{ overflow-wrap:anywhere; }
-	.render-gallery{ padding:60px 12px 68px; }
-	.gallery-figure{ width:100%; margin:0; max-height:calc(100dvh - 128px); }
-	#gallery-image{ max-height:calc(100vh - 250px); max-height:calc(100dvh - 250px); }
-	.gallery-navigation{ position:absolute; bottom:max(12px, env(safe-area-inset-bottom)); top:auto; font-size:26px; padding:8px 14px; }
-	.gallery-previous{ left:calc(50% - 62px); }
-	.gallery-next{ right:calc(50% - 62px); }
-	.gallery-close{ top:max(8px, env(safe-area-inset-top)); right:12px; font-size:30px; padding:7px 13px; }
-	#gallery-title{ font-size:21px; }
-	#gallery-description{ font-size:14px; }
 }
 @media (max-width: 480px){
 	nav{ padding:10px 12px; }
@@ -1005,12 +901,4 @@ a.ModelImgLinkVert[aria-current="true"]{ opacity:1; outline:2px solid #b8dcff; o
 }
 @media (max-height: 500px) and (orientation: landscape){
 	header{ position:relative; }
-	.render-gallery{ padding:12px 64px; }
-	.gallery-figure{ max-height:calc(100dvh - 24px); }
-	#gallery-image{ max-height:calc(100dvh - 115px); }
-	.gallery-navigation{ top:calc(50% - 24px); bottom:auto; }
-	.gallery-previous{ left:8px; }
-	.gallery-next{ right:8px; }
-	.gallery-close{ right:8px; top:4px; }
-	#gallery-title{ margin-top:4px; font-size:18px; }
 }
