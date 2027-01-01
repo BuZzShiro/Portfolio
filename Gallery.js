@@ -13,7 +13,9 @@
     </div>`;
   document.body.append(viewer);
   const one = selector => viewer.querySelector(selector);
-  const images = [...project.querySelectorAll('.shot img, .RenderLink img')];
+  const artwork = [...project.querySelectorAll('#gallery .shot img, .RenderLink img')];
+  const gameplay = [...project.querySelectorAll('#gameplay .shot img')];
+  let images = artwork;
   const current = one('img');
   const phone = matchMedia('(max-width:680px) and (orientation: portrait)');
   let position = 0;
@@ -40,6 +42,9 @@
       button.insertAdjacentHTML('beforeend','<span class="icon-btn" aria-hidden="true"><svg><use href="#expand"></use></svg></span>');
     }
     button.onclick = () => {
+      const isGameplay = button.closest('#gameplay');
+      images = isGameplay ? gameplay : artwork;
+      viewer.setAttribute('aria-label', isGameplay ? 'Gameplay viewer' : 'Artwork viewer');
       selectArt(button.classList.contains('enlarge') && phone.matches ? 1 : Number(button.dataset.index ?? index));
       viewer.showModal();
     };
